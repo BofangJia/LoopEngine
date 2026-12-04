@@ -359,4 +359,16 @@
     e.target.classList.add('done');
     setTimeout(() => { e.target.textContent = 'Copy'; e.target.classList.remove('done'); }, 1600);
   });
+
+  // Live upvote count from the Hugging Face paper page, shown once the paper has votes
+  const hfPaper = document.querySelector('.btn.hf-paper')
+  if (hfPaper) fetch('https://huggingface.co/api/papers/2612.06147')
+    .then((r) => (r.ok ? r.json() : null))
+    .then((d) => {
+      if (!d || !(d.upvotes > 0)) return
+      const n = hfPaper.querySelector('.upvotes')
+      n.textContent = '▲ ' + d.upvotes
+      n.hidden = false
+    })
+    .catch(() => {})
 })();

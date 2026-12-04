@@ -17,6 +17,7 @@ Ziwei Wang<sup>1✉</sup>
 Official implementation of **[LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](https://arxiv.org/abs/2612.06147)**.
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.06147-b31b1b)](https://arxiv.org/abs/2612.06147)
+[![HF Paper](https://img.shields.io/badge/%F0%9F%A4%97%20HF-Paper-ffcc4d)](https://huggingface.co/papers/2612.06147)
 [![Project Page](https://img.shields.io/badge/Project-Page-2f6feb)](https://bofangjia.github.io/LoopEngine/)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Checkpoints-ffcc4d)](https://huggingface.co/collections/bofang1227/loopengine)
 [![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey)](LICENSE)
@@ -114,7 +115,7 @@ The benchmark guides download them, start LoopEngine from π_0 and evaluate π_1
 
 | Resource | Link |
 |---|---|
-| Paper | [arXiv](https://arxiv.org/abs/2612.06147) · [PDF](https://arxiv.org/pdf/2612.06147) |
+| Paper | [arXiv](https://arxiv.org/abs/2612.06147) · [PDF](https://arxiv.org/pdf/2612.06147) · [Hugging Face paper page](https://huggingface.co/papers/2612.06147) |
 | Project page | [bofangjia.github.io/LoopEngine](https://bofangjia.github.io/LoopEngine/) |
 | Hugging Face | [LoopEngine collection](https://huggingface.co/collections/bofang1227/loopengine) |
 
