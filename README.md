@@ -14,9 +14,9 @@ Ziwei Wang<sup>1✉</sup>
 
 <sup>†</sup>Project Lead, <sup>✉</sup>Corresponding Author
 
-Official implementation of **[LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](https://bofangjia.github.io/LoopEngine/static/paper/LoopEngine.pdf)**.
+Official implementation of **[LoopEngine: Recursive Self-Improvement of Generalist Robot Policies from Deployment Rollouts](https://arxiv.org/abs/2612.06147)**.
 
-[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b)](https://bofangjia.github.io/LoopEngine/static/paper/LoopEngine.pdf)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.06147-b31b1b)](https://arxiv.org/abs/2612.06147)
 [![Project Page](https://img.shields.io/badge/Project-Page-2f6feb)](https://bofangjia.github.io/LoopEngine/)
 [![Hugging Face](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Checkpoints-ffcc4d)](https://huggingface.co/collections/bofang1227/loopengine)
 [![License](https://img.shields.io/badge/License-Apache%202.0-lightgrey)](LICENSE)
@@ -114,7 +114,7 @@ The benchmark guides download them, start LoopEngine from π_0 and evaluate π_1
 
 | Resource | Link |
 |---|---|
-| Paper | [PDF](https://bofangjia.github.io/LoopEngine/static/paper/LoopEngine.pdf) |
+| Paper | [arXiv](https://arxiv.org/abs/2612.06147) · [PDF](https://arxiv.org/pdf/2612.06147) |
 | Project page | [bofangjia.github.io/LoopEngine](https://bofangjia.github.io/LoopEngine/) |
 | Hugging Face | [LoopEngine collection](https://huggingface.co/collections/bofang1227/loopengine) |
 
@@ -127,7 +127,7 @@ The benchmark guides download them, start LoopEngine from π_0 and evaluate π_1
 
 ## Citation
 
-If you use LoopEngine in your research, please cite our [paper](https://bofangjia.github.io/LoopEngine/static/paper/LoopEngine.pdf):
+If you use LoopEngine in your research, please cite our [paper](https://arxiv.org/abs/2612.06147):
 
 ```bibtex
 @article{jia2026loopengine,
@@ -139,7 +139,9 @@ If you use LoopEngine in your research, please cite our [paper](https://bofangji
             Liang, Jingsong and Zheng, Yingqi and Tang, Peizhi and
             Lin, Minghui and Xue, Yuquan and Wang, Xiaofeng and
             Zhu, Zheng and Li, Wanhua and Wang, Ziwei},
-  year   = {2026}
+  journal = {arXiv preprint arXiv:2612.06147},
+  year   = {2026},
+  url    = {https://arxiv.org/abs/2612.06147}
 }
 ```
 
