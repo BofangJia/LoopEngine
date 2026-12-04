@@ -1,0 +1,252 @@
+diff --git a/envs/_base_task.py b/envs/_base_task.py
+index 982e6ec..383af12 100644
+--- a/envs/_base_task.py
++++ b/envs/_base_task.py
+@@ -68,6 +68,7 @@ class Base_Task(gym.Env):
+         self.save_data = kwags.get("save_data", False)
+         self.dual_arm = kwags.get("dual_arm", True)
+         self.eval_mode = kwags.get("eval_mode", False)
++        self.texture_split = kwags.get("texture_split", "unseen" if self.eval_mode else "seen")
+ 
+         self.need_topp = True  # TODO
+ 
+@@ -274,7 +275,7 @@ class Base_Task(gym.Env):
+         table_height += self.table_z_bias
+ 
+         if self.random_background:
+-            texture_type = "seen" if not self.eval_mode else "unseen"
++            texture_type = self.texture_split
+             directory_path = f"./assets/background_texture/{texture_type}"
+             file_count = len(
+                 [name for name in os.listdir(directory_path) if os.path.isfile(os.path.join(directory_path, name))])
+diff --git a/envs/camera/camera.py b/envs/camera/camera.py
+index 46d960d..331b4ea 100644
+--- a/envs/camera/camera.py
++++ b/envs/camera/camera.py
+@@ -40,6 +40,9 @@ except:
+         exit()
+ 
+ 
++
++SKIP_CAMERAS = set(filter(None, os.environ.get("ROBOTWIN_SKIP_CAMERAS", "").split(",")))
++
+ class Camera:
+ 
+     def __init__(self, bias=0, random_head_camera_dis=0, **kwags):
+@@ -276,8 +279,9 @@ class Camera:
+             self.left_camera.take_picture()
+             self.right_camera.take_picture()
+ 
+-        for camera in self.static_camera_list:
+-            camera.take_picture()
++        for camera, camera_name in zip(self.static_camera_list, self.static_camera_name):
++            if camera_name not in SKIP_CAMERAS:
++                camera.take_picture()
+ 
+         # ================================= sensor camera =================================
+         # self.head_sensor.take_picture()
+@@ -355,7 +359,7 @@ class Camera:
+                 if self.collect_head_camera:
+                     res[camera_name] = {}
+                     res[camera_name]["rgba"] = _get_rgba(camera)
+-            else:
++            elif camera_name not in SKIP_CAMERAS:
+                 res[camera_name] = {}
+                 res[camera_name]["rgba"] = _get_rgba(camera)
+         # ================================= sensor camera =================================
+diff --git a/envs/robot/robot.py b/envs/robot/robot.py
+index 9dfc08f..bb93c4f 100644
+--- a/envs/robot/robot.py
++++ b/envs/robot/robot.py
+@@ -132,7 +132,8 @@ class Robot:
+                 self.right_conn.send({"cmd": "reset"})
+                 _ = self.right_conn.recv()
+         else:
+-            if not isinstance(self.left_planner, CuroboPlanner) or not isinstance(self.right_planner, CuroboPlanner):
++            if not isinstance(self.left_planner, (CuroboPlanner, GripperOnlyPlanner)) or not isinstance(
++                    self.right_planner, (CuroboPlanner, GripperOnlyPlanner)):
+                 self.set_planner(scene=scene)
+ 
+         self.init_joints()
+@@ -264,7 +265,11 @@ class Robot:
+             abs_left_curobo_yml_path = abs_left_curobo_yml_path.replace("curobo.yml", "curobo_left.yml")
+             abs_right_curobo_yml_path = abs_right_curobo_yml_path.replace("curobo.yml", "curobo_right.yml")
+ 
+-        if not self.communication_flag:
++        if os.environ.get("ROBOTWIN_NO_CUROBO") == "1":
++            self.communication_flag = False
++            self.left_planner = GripperOnlyPlanner()
++            self.right_planner = GripperOnlyPlanner()
++        elif not self.communication_flag:
+             self.left_planner = CuroboPlanner(self.left_entity_origion_pose,
+                                               self.left_arm_joints_name,
+                                               [joint.get_name() for joint in self.left_entity.get_active_joints()],
+@@ -712,3 +717,14 @@ def planner_process_worker(conn, args):
+             break
+         except Exception as e:
+             conn.send({"error": str(e)})
++
++
++class GripperOnlyPlanner:
++
++    def plan_grippers(self, now_val, target_val):
++        num_step = 200
++        return {
++            "num_step": num_step,
++            "per_step": (target_val - now_val) / num_step,
++            "result": np.linspace(now_val, target_val, num_step),
++        }
+--- a/envs/utils/create_actor.py
++++ b/envs/utils/create_actor.py
+@@ -8,7 +8,14 @@
+ 
+ from .actor_utils import Actor, ArticulationActor
+ 
++NEAR_BLACK = 1e-6
+ 
++
++def _base_color(color):
++    rgb = [float(c) for c in color[:3]]
++    return [*([NEAR_BLACK] * 3 if rgb == [0.0, 0.0, 0.0] else rgb), 1]
++
++
+ class UnStableError(Exception):
+ 
+     def __init__(self, msg):
+@@ -60,7 +67,7 @@
+         material.metallic = 0.1
+         material.roughness = 0.3
+     else:
+-        material = sapien.render.RenderMaterial(base_color=[*color[:3], 1])
++        material = sapien.render.RenderMaterial(base_color=_base_color(color))
+ 
+     # create render body for visualization
+     render_component = sapien.render.RenderBodyComponent()
+@@ -233,7 +240,7 @@
+         material.metallic = 0.1
+         material.roughness = 0.3
+     else:
+-        material = sapien.render.RenderMaterial(base_color=[*color[:3], 1])
++        material = sapien.render.RenderMaterial(base_color=_base_color(color))
+ 
+     # create render body for visualization
+     render_component = sapien.render.RenderBodyComponent()
+@@ -281,7 +288,7 @@
+         sapien.render.RenderShapeCylinder(
+             radius=radius,
+             half_length=half_length,
+-            material=sapien.render.RenderMaterial(base_color=[*color[:3], 1]),
++            material=sapien.render.RenderMaterial(base_color=_base_color(color)),
+         ))
+ 
+     entity.add_component(rigid_component)
+@@ -311,7 +318,7 @@
+     render_component = sapien.render.RenderBodyComponent()
+     render_component.attach(
+         # add a box visual shape with given size and rendering material
+-        sapien.render.RenderShapeBox(half_size, sapien.render.RenderMaterial(base_color=[*color[:3], 1])))
++        sapien.render.RenderShapeBox(half_size, sapien.render.RenderMaterial(base_color=_base_color(color))))
+ 
+     entity.add_component(render_component)
+     entity.set_pose(pose)
+--- a/envs/place_a2b_left.py
++++ b/envs/place_a2b_left.py
+@@ -1,4 +1,5 @@
+ import glob
++import json
+ from ._base_task import Base_Task
+ from .utils import *
+ import sapien
+@@ -17,7 +18,9 @@
+ 
+         def get_available_model_ids(modelname):
+             asset_path = os.path.join("assets/objects", modelname)
+-            json_files = glob.glob(os.path.join(asset_path, "model_data*.json"))
++            with open(os.environ["ROBOTWIN_ASSET_ORDER"]) as stream:
++                model_order = json.load(stream)[modelname]
++            json_files = [os.path.join(asset_path, name) for name in model_order]
+ 
+             available_ids = []
+             for file in json_files:
+--- a/envs/place_a2b_right.py
++++ b/envs/place_a2b_right.py
+@@ -1,4 +1,5 @@
+ import glob
++import json
+ from ._base_task import Base_Task
+ from .utils import *
+ import sapien
+@@ -17,7 +18,9 @@
+ 
+         def get_available_model_ids(modelname):
+             asset_path = os.path.join("assets/objects", modelname)
+-            json_files = glob.glob(os.path.join(asset_path, "model_data*.json"))
++            with open(os.environ["ROBOTWIN_ASSET_ORDER"]) as stream:
++                model_order = json.load(stream)[modelname]
++            json_files = [os.path.join(asset_path, name) for name in model_order]
+ 
+             available_ids = []
+             for file in json_files:
+--- a/envs/place_object_scale.py
++++ b/envs/place_object_scale.py
+@@ -4,6 +4,7 @@
+ import sapien
+ import math
+ import glob
++import json
+ import numpy as np
+ 
+ 
+@@ -31,7 +32,9 @@
+ 
+         def get_available_model_ids(modelname):
+             asset_path = os.path.join("assets/objects", modelname)
+-            json_files = glob.glob(os.path.join(asset_path, "model_data*.json"))
++            with open(os.environ["ROBOTWIN_ASSET_ORDER"]) as stream:
++                model_order = json.load(stream)[modelname]
++            json_files = [os.path.join(asset_path, name) for name in model_order]
+ 
+             available_ids = []
+             for file in json_files:
+--- a/envs/place_object_stand.py
++++ b/envs/place_object_stand.py
+@@ -3,6 +3,7 @@
+ import sapien
+ import math
+ import glob
++import json
+ from copy import deepcopy
+ 
+ 
+@@ -30,7 +31,9 @@
+ 
+         def get_available_model_ids(modelname):
+             asset_path = os.path.join("assets/objects", modelname)
+-            json_files = glob.glob(os.path.join(asset_path, "model_data*.json"))
++            with open(os.environ["ROBOTWIN_ASSET_ORDER"]) as stream:
++                model_order = json.load(stream)[modelname]
++            json_files = [os.path.join(asset_path, name) for name in model_order]
+ 
+             available_ids = []
+             for file in json_files:
+--- a/envs/put_object_cabinet.py
++++ b/envs/put_object_cabinet.py
+@@ -2,6 +2,7 @@
+ from .utils import *
+ import sapien
+ import glob
++import json
+ 
+ 
+ class put_object_cabinet(Base_Task):
+@@ -41,7 +42,9 @@
+ 
+         def get_available_model_ids(modelname):
+             asset_path = os.path.join("assets/objects", modelname)
+-            json_files = glob.glob(os.path.join(asset_path, "model_data*.json"))
++            with open(os.environ["ROBOTWIN_ASSET_ORDER"]) as stream:
++                model_order = json.load(stream)[modelname]
++            json_files = [os.path.join(asset_path, name) for name in model_order]
+             available_ids = []
+             for file in json_files:
+                 base = os.path.basename(file)

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "loopengine"
+version = "0.1.0"
+description = "LoopEngine: recursive self-improvement of generalist robot policies from deployment rollouts"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = ["numpy"]
+
+[tool.setuptools.packages.find]
+include = ["loopengine*"]
+
+[tool.setuptools.package-data]
+"loopengine.benchmarks.robotwin" = ["scenes.json.gz", "asset_order.json"]

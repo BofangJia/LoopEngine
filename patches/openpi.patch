@@ -1,0 +1,31 @@
+diff --git a/src/openpi/shared/array_typing.py b/src/openpi/shared/array_typing.py
+index 569eafe..1506d51 100644
+--- a/src/openpi/shared/array_typing.py
++++ b/src/openpi/shared/array_typing.py
+@@ -33,7 +33,12 @@ Array = jax.Array | torch.Tensor
+ 
+ def _check_dataclass_annotations(self, typechecker):
+     if not any(
+-        frame.frame.f_globals.get("__name__") in {"jax._src.tree_util", "flax.nnx.transforms.compilation"}
++        frame.frame.f_globals.get("__name__")
++        in {
++            "jax._src.tree_util",
++            "jax._src.stages",
++            "flax.nnx.transforms.compilation",
++        }
+         for frame in inspect.stack()
+     ):
+         return _original_check_dataclass_annotations(self, typechecker)
+@@ -57,8 +62,10 @@ def typecheck(t: T) -> T:
+ def disable_typechecking():
+     initial = config.jaxtyping_disable
+     config.update("jaxtyping_disable", True)  # noqa: FBT003
+-    yield
+-    config.update("jaxtyping_disable", initial)
++    try:
++        yield
++    finally:
++        config.update("jaxtyping_disable", initial)
+ 
+ 
+ def check_pytree_equality(*, expected: PyTree, got: PyTree, check_shapes: bool = False, check_dtypes: bool = False):

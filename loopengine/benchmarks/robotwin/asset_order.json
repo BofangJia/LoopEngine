@@ -1,0 +1,772 @@
+{
+ "091_kettle": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "023_tissue-box": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "cube": [],
+ "075_bread": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "025_chips-tub": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "029_olive-oil": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "060_kitchenpot": [],
+ "034_knife": [
+  "model_data0.json"
+ ],
+ "068_boxdrink": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "070_paymentsign": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "101_milk-tea": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "118_tooth-paste": [
+  "model_data0.json"
+ ],
+ "036_cabinet": [],
+ "120_plant": [
+  "model_data0.json"
+ ],
+ "054_baguette": [
+  "model_data2.json",
+  "model_data3.json"
+ ],
+ "004_fluted-block": [
+  "model_data1.json",
+  "model_data0.json"
+ ],
+ "050_bell": [
+  "model_data1.json",
+  "model_data0.json"
+ ],
+ "053_teanet": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data7.json",
+  "model_data6.json"
+ ],
+ "112_tea-box": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "001_bottle": [
+  "model_data21.json",
+  "model_data5.json",
+  "model_data4.json",
+  "model_data17.json",
+  "model_data20.json",
+  "model_data11.json",
+  "model_data1.json",
+  "model_data22.json",
+  "model_data2.json",
+  "model_data18.json",
+  "model_data3.json",
+  "model_data14.json",
+  "model_data0.json",
+  "model_data15.json",
+  "model_data7.json",
+  "model_data19.json",
+  "model_data10.json",
+  "model_data6.json",
+  "model_data16.json",
+  "model_data13.json",
+  "model_data12.json",
+  "model_data9.json",
+  "model_data8.json"
+ ],
+ "041_shoe": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data7.json",
+  "model_data6.json",
+  "model_data9.json",
+  "model_data8.json"
+ ],
+ "065_soy-sauce": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "048_stapler": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "097_screen": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "052_dumbbell": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "062_plasticbox": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data7.json",
+  "model_data10.json",
+  "model_data6.json",
+  "model_data9.json",
+  "model_data8.json"
+ ],
+ "009_kettle": [],
+ "107_soap": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "sapien-block2": [],
+ "115_perfume": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "015_laptop": [],
+ "064_msg": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "106_skillet": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "066_vinegar": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data0.json"
+ ],
+ "083_brush": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "030_drill": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "014_bookcase": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "103_fruit": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "058_markpen": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "026_pet-collar": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "099_fan": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "098_speaker": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "024_scanner": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "090_trophy": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "077_phone": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "006_hamburg": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "116_keyboard": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "028_roll-paper": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "042_wooden_box": [
+  "model_data0.json"
+ ],
+ "093_brush-pen": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "045_sand-clock": [
+  "model_data1.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "049_shampoo": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data7.json",
+  "model_data6.json"
+ ],
+ "108_block": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "027_table-tennis": [
+  "model_data1.json",
+  "model_data0.json"
+ ],
+ "046_alarm-clock": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "043_book": [
+  "model_data1.json",
+  "model_data0.json"
+ ],
+ "104_board": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "055_small-speaker": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json"
+ ],
+ "033_fork": [
+  "model_data0.json"
+ ],
+ "019_coaster": [
+  "model_data0.json"
+ ],
+ "013_dumbbell-rack": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "018_microphone": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data0.json"
+ ],
+ "072_electronicscale": [
+  "model_data5.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "087_waterer": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data7.json",
+  "model_data6.json"
+ ],
+ "119_mini-chalkboard": [
+  "model_data0.json"
+ ],
+ "102_roller": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data0.json"
+ ],
+ "094_rest": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "088_wineglass": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "032_screwdriver": [
+  "model_data0.json"
+ ],
+ "076_breadbasket": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "117_whiteboard-eraser": [
+  "model_data0.json"
+ ],
+ "031_jam-jar": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "109_hydrating-oil": [
+  "model_data5.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data0.json"
+ ],
+ "089_globe": [
+  "model_data2.json",
+  "model_data3.json"
+ ],
+ "vis_box": [],
+ "047_mouse": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data0.json"
+ ],
+ "016_oven": [],
+ "111_callbell": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "081_playingcards": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data0.json"
+ ],
+ "012_plant-pot": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "095_glue": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "sapien-block1": [],
+ "040_rack": [
+  "model_data0.json"
+ ],
+ "057_toycar": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "079_remotecontrol": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "017_calculator": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "008_tray": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "038_milk-box": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "069_vagetable": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "082_smallshovel": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "105_sauce-can": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data2.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "100_seal": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "005_french-fries": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "059_pencup": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "084_woodenmallet": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "011_dustbin": [
+  "model_data0.json"
+ ],
+ "056_switch": [],
+ "010_pen": [],
+ "039_mug": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data11.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data7.json",
+  "model_data10.json",
+  "model_data6.json",
+  "model_data12.json",
+  "model_data9.json",
+  "model_data8.json"
+ ],
+ "080_pillbottle": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json"
+ ],
+ "051_candlestick": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "092_notebook": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data0.json"
+ ],
+ "022_cup-with-liquid": [
+  "model_data0.json"
+ ],
+ "074_displaystand": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "037_box": [],
+ "086_woodenblock": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "114_bottle": [
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json"
+ ],
+ "objaverse": [],
+ "078_phonestand": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "003_plate": [
+  "model_data0.json"
+ ],
+ "021_cup": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data11.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data7.json",
+  "model_data10.json",
+  "model_data6.json",
+  "model_data12.json",
+  "model_data9.json",
+  "model_data8.json"
+ ],
+ "035_apple": [
+  "model_data1.json",
+  "model_data0.json"
+ ],
+ "007_shoe-box": [
+  "model_data0.json"
+ ],
+ "067_steamer": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data0.json"
+ ],
+ "020_hammer": [
+  "model_data0.json"
+ ],
+ "063_tabletrashbin": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data7.json",
+  "model_data10.json",
+  "model_data6.json",
+  "model_data9.json",
+  "model_data8.json"
+ ],
+ "002_bowl": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data7.json",
+  "model_data6.json"
+ ],
+ "096_cleaner": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "085_gong": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "061_battery": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ],
+ "044_microwave": [],
+ "113_coffee-box": [
+  "model_data5.json",
+  "model_data4.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "071_can": [
+  "model_data5.json",
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json",
+  "model_data6.json"
+ ],
+ "073_rubikscube": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data0.json"
+ ],
+ "110_basket": [
+  "model_data1.json",
+  "model_data2.json",
+  "model_data3.json",
+  "model_data0.json"
+ ]
+}
